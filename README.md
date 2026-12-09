@@ -1,23 +1,23 @@
-# Oentrix Intelligence
+# Cloud Book Studio
 
-Oentrix Intelligence — AI tool by Oentrix.
+Cloud Book Studio website.
 
 ## About
 
-The live site presents Oentrix Intelligence as an intelligent AI workspace with a chat interface. Visitors can start a new chat, ask questions, attach an image or use voice controls, and the homepage links to login and registration for saving projects and history.
+The live site presents CloudBook Studio as a digital flipbook and annotation studio, described on the homepage as a 3D interactive flipbook and cloud annotation product of Oentrix Limited. Visitors can upload a PDF, read with a page-turning book feel, mark pages with pen and highlighter tools, and save work to the cloud.
 
 ## Features / Services
 
-- AI chat workspace with a new chat option
-- Ask questions or ask to create a photo from the message box
-- Image attachment in the chat interface
-- Voice chat mode and voice input controls
-- New project creation
-- Login and registration for saving projects, search and history
+- Upload PDF with the first page set automatically as the cover
+- 3D interactive flipbook reading experience
+- Cloud annotation with pen and highlighter marking
+- My books and my notes sections
+- Search by book title, topic or category
+- All, annotated, recent upload and private book filters
 
 ## Website
 
-[https://intelligence.oentrix.com](https://intelligence.oentrix.com)
+[https://cloudbookstudio.oentrix.com](https://cloudbookstudio.oentrix.com)
 
 ## Repository structure
 
